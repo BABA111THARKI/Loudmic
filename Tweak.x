@@ -81,7 +81,7 @@ static OSStatus myInputCallback(void *inRefCon, AudioUnitRenderActionFlags *ioAc
 
 %hookf(OSStatus, AudioUnitSetProperty, AudioUnit inUnit, AudioUnitPropertyID inID,
        AudioUnitScope inScope, AudioUnitElement inElement, const void *inData, UInt32 inDataSize) {
-    if (inID == kAudioUnitProperty_SetInputCallback && inData &&
+    if (inID == kAudioOutputUnitProperty_SetInputCallback && inData &&
         inDataSize >= sizeof(AURenderCallbackStruct)) {
         AURenderCallbackStruct *s = (AURenderCallbackStruct *)inData;
         if (s->inputProc && s->inputProc != myInputCallback) {
