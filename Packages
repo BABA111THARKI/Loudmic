@@ -1,14 +1,14 @@
 Package: com.loudmic.tweak
 Version: 1.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: Me
-Installed-Size: 196
+Installed-Size: 84
 Depends: mobilesubstrate
-Filename: debs/com.loudmic.tweak_1.0_iphoneos-arm64.deb
-Size: 6344
-MD5sum: 7d8f303df703899e682e77d956e8c818
-SHA1: 0fb8a85f8eee2954f099b20374bc516f3b659bbe
-SHA256: b830f7b6b2b2f2188524d7c01af8974b853d473298f43a2ed430650caffbd7a1
+Filename: debs/com.loudmic.tweak_1.0_iphoneos-arm.deb
+Size: 4854
+MD5sum: 54ecba3a6c2001d00b715ca26090bfe3
+SHA1: 0de5fe905a81ee829d8b325aaa391145973cff77
+SHA256: 30f9ddf328e65c9d95d5efaf1847b4c8d59eb173250c44ab74389fb2a91422cf
 Section: Tweaks
 Description: Mic ki awaz khuli rakhta hai
 Author: Me
